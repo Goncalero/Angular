@@ -45,3 +45,8 @@ console.log(author);
 console.log('Song: ', audioPlayer.song);
 console.log('Duration: ', audioPlayer.songDuration);
 
+
+//Para desdestructurar un array
+const [ , , trunks = 'Not found']: string[] = ['Goku', 'Vegeta']
+console.log('Personaje 3: ', trunks);
+
