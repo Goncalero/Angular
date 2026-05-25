@@ -1,6 +1,6 @@
 
 
-interface Product{
+export interface Product{
     description: string
     price: number
 }
@@ -25,7 +25,7 @@ interface TaxCalculationOptions{
 // SE PUEDE HACER DE ESTAS 3 MANERAS, PERO LA LÍNEA NO COMENTADA, ES LA ÓPTIMA
 // function taxCalculation( options:TaxCalculationOptions ): [number, number]{
 // function taxCalculation( { tax, products }: TaxCalculationOptions ): [number, number]{
-function taxCalculation( options: TaxCalculationOptions ): [number, number]{
+export function taxCalculation( options: TaxCalculationOptions ): [number, number]{
 
     const { tax, products } = options
 
